@@ -1,4 +1,3 @@
-
 * {
   margin: 0;
   padding: 0;
@@ -28,14 +27,32 @@ body,
   overflow: hidden;
 }
 
+/* =========================================
+   APP CONTENT – FLEX COLUMN
+========================================= */
 .app-content {
   flex: 1;
   display: flex;
   flex-direction: column;
   padding: 16px 20px 10px 20px;
   overflow: hidden;
+  min-height: 0; /* critical */
 }
 
+/* =========================================
+   PLAYLIST WRAPPER – fills remaining space on ALL screens
+========================================= */
+.playlist-wrapper {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* =========================================
+   SPLASH SCREEN
+========================================= */
 .splash-screen {
   position: fixed;
   inset: 0;
@@ -53,7 +70,6 @@ body,
   color: #ffffff;
 }
 
-/* Glow orbs */
 .splash-screen::before,
 .splash-screen::after {
   content: "";
@@ -87,7 +103,6 @@ body,
   100% { transform: translate(40px, -30px) scale(1.2); }
 }
 
-
 .splash-content {
   position: relative;
   z-index: 2;
@@ -97,7 +112,6 @@ body,
   text-align: center;
   padding: 0 24px;
 }
-
 
 .splash-logo {
   width: 120px;
@@ -133,11 +147,11 @@ body,
   flex-wrap: wrap;
   justify-content: center;
   align-items: baseline;
-  gap: 0 8px; 
+  gap: 0 8px;
 }
 
 .welcome-text span {
-  display: inline; 
+  display: inline;
   font-size: 72px;
   font-weight: 700;
   letter-spacing: -2px;
@@ -243,9 +257,10 @@ body,
   font-weight: 300;
 }
 
-
+/* =========================================
+   DESKTOP (≥769px)
+========================================= */
 @media (min-width: 769px) {
- 
   .splash-logo {
     width: 90px;
     height: 90px;
@@ -301,7 +316,6 @@ body,
     margin-top: 20px;
   }
 
- 
   .splash-screen::before {
     width: 500px;
     height: 500px;
@@ -313,76 +327,69 @@ body,
   }
 }
 
+/* =========================================
+   MOBILE (≤768px)
+========================================= */
 @media (max-width: 768px) {
+  /* === Force full viewport height on mobile === */
+  .app-container {
+    height: 100dvh;
+    height: -webkit-fill-available;
+    min-height: 100dvh;
+  }
+
   .app-main {
+    flex: 1 1 auto;
     flex-direction: column;
+    min-height: 0;
+    height: 100%;           /* ← critical */
     overflow: hidden;
   }
 
   .app-content {
-    padding: 8px 12px 4px 12px;
-    flex: 1;
+    flex: 1 1 auto;
+    min-height: 0;
+    height: 100%;           /* ← critical */
+    padding: 8px 12px 4px;
     overflow: hidden;
+    display: flex;
+    flex-direction: column;
   }
 
-  /* Splash mobile overrides */
-  .splash-content {
-    padding: 0 20px;
+  .playlist-wrapper {
+    flex: 1 1 auto;
+    min-height: 0;
+    height: 100%;           /* ← critical */
+    overflow-y: auto;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
   }
 
-  .splash-logo {
-    width: 100px;
-    height: 100px;
-    margin-bottom: 20px;
+  .music-player {
+    flex-shrink: 0;
+    margin: 0 !important;   /* remove any hidden margin */
   }
 
-  .welcome-text {
-    font-size: 32px;
-  }
-
-  .welcome-text span {
-    font-size: 52px;
-    letter-spacing: -1.5px;
-  }
-
-  .developer-name {
-    font-size: 18px;
-    margin-top: 14px;
-  }
-
-  .loading-section {
-    margin-top: 40px;
-  }
-
-  .loading-section p {
-    font-size: 13px;
-  }
-
-  .loading-bar {
-    gap: 10px;
-    width: 50px;
-  }
-
+  /* Splash overrides (keep your existing) */
+  .splash-content { padding: 0 20px; }
+  .splash-logo { width: 100px; height: 100px; margin-bottom: 20px; }
+  .welcome-text { font-size: 32px; }
+  .welcome-text span { font-size: 52px; letter-spacing: -1.5px; }
+  .developer-name { font-size: 18px; margin-top: 14px; }
+  .loading-section { margin-top: 40px; }
+  .loading-section p { font-size: 13px; }
+  .loading-bar { gap: 10px; width: 50px; }
   .loading-progress,
   .loading-progress::before,
-  .loading-progress::after {
-    width: 10px;
-    height: 10px;
-  }
-
-  .loading-progress::before {
-    left: -16px;
-  }
-
-  .loading-progress::after {
-    right: -16px;
-  }
-
-  .loading-status {
-    font-size: 11px;
-  }
+  .loading-progress::after { width: 10px; height: 10px; }
+  .loading-progress::before { left: -16px; }
+  .loading-progress::after { right: -16px; }
+  .loading-status { font-size: 11px; }
 }
-
+/* =========================================
+   SMALL MOBILE (≤360px)
+========================================= */
 @media (max-width: 360px) {
   .splash-logo {
     width: 80px;
@@ -425,4 +432,5 @@ body,
   .loading-progress::after {
     right: -12px;
   }
+  
 }

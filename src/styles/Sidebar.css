@@ -222,8 +222,6 @@
 
 @media (max-width: 768px) {
 
-  /* Hide desktop sidebar */
-
   .sidebar-desktop {
     display: none;
   }

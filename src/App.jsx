@@ -599,16 +599,15 @@ function App() {
             volume={volume}
             onVolumeChange={handleVolumeChange}
           />
-
-          <Playlist
-            playlist={selectedPlaylist}
-            currentSong={currentSong}
-            onSelectSong={handleSelectSong}
-            onRemoveSong={handleRemoveSong}
-          />
-
+  <div className="playlist-wrapper">
+            <Playlist
+              playlist={selectedPlaylist}
+              currentSong={currentSong}
+              onSelectSong={handleSelectSong}
+              onRemoveSong={handleRemoveSong}
+            />
+          </div>
         </div>
-
       </div>
 
       <Footer />
