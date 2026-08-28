@@ -137,48 +137,68 @@ A branded startup screen featuring:
 - Yellow → Pink gradient
 - Smooth transition into the application
 
-🎨 Brand & Design
+## 🎨 **Brand & Design**
 
-Brand Gradient
+### **Brand Gradient**
 
+```css
 linear-gradient(135deg, #FFAE24, #FF3F7F);
-Color	Hex
-🟡 Gold / Yellow	#FFAE24
-🩷 Pink	#FF3F7F
-🌑 Background	#07111F
-⚪ Primary Text	#F5F5F5
-🔘 Secondary Text	#8D96A8
-🎵 Playlist Collection
-#	Playlist	Genre / Mood	Songs
-01	🔥 Trending Pahadi Vibes	Modern Garhwali / Kumaoni	20
-02	🏔️ Old Pahadi Songs	Classic Folk	10
-03	🪔 Pahadi Ritual Songs	Traditional Ritual Music	10
-04	🎤 Pahadi Rap	Rap & Hip-Hop	10
-05	🥁 Pahadi Beat	Dance & Upbeat Folk	10
-06	🌙 Padosi Mulkh Vibes	Pakistani Soul & Pop	16
-07	❤️ Bollywood Soulful	Romantic & Emotional	36
-08	🔥 Punjabi Hits	Party & Chartbusters	34
-09	💕 Punjabi Love	Romantic Punjabi	25
-10	💃 Bollywood Dance Hits	High-Energy Dance	18
+```
+
+### **Color Palette**
+
+| Color                 | Hex       |
+| --------------------- | --------- |
+| 🟡 **Gold / Yellow**  | `#FFAE24` |
+| 🩷 **Pink**           | `#FF3F7F` |
+| 🌑 **Background**     | `#07111F` |
+| ⚪ **Primary Text**    | `#F5F5F5` |
+| 🔘 **Secondary Text** | `#8D96A8` |
+
+---
+
+## 🎵 **Playlist Collection**
+
+|  **#** | **Playlist**                 | **Genre / Mood**          | **Songs** |
+| :----: | ---------------------------- | ------------------------- | :-------: |
+| **01** | 🔥 **Trending Pahadi Vibes** | Modern Garhwali / Kumaoni |   **20**  |
+| **02** | 🏔️ **Old Pahadi Songs**     | Classic Folk              |   **10**  |
+| **03** | 🪔 **Pahadi Ritual Songs**   | Traditional Ritual Music  |   **10**  |
+| **04** | 🎤 **Pahadi Rap**            | Rap & Hip-Hop             |   **10**  |
+| **05** | 🥁 **Pahadi Beat**           | Dance & Upbeat Folk       |   **10**  |
+| **06** | 🌙 **Padosi Mulkh Vibes**    | Pakistani Soul & Pop      |   **16**  |
+| **07** | ❤️ **Bollywood Soulful**     | Romantic & Emotional      |   **36**  |
+| **08** | 🔥 **Punjabi Hits**          | Party & Chartbusters      |   **34**  |
+| **09** | 💕 **Punjabi Love**          | Romantic Punjabi          |   **25**  |
+| **10** | 💃 **Bollywood Dance Hits**  | High-Energy Dance         |   **18**  |
 
 <br>
 
 <div align="center">
 
-🎧 10 Playlists • 189 Songs • Multiple Genres
+### 🎧 **10 Playlists • 189 Songs • Multiple Genres**
 
 </div>
 
-🛠️ Tech Stack
-Technology	Purpose
-⚛️ React 18	Frontend UI
-⚡ Vite	Development & Build Tool
-🟨 JavaScript	Application Logic
-🎨 CSS3	Custom Styling & Responsive Design
-🎵 React Icons	UI Icons
-📲 PWA	Installable Web App
-🎛️ Media Session API	Media Controls
-📁 Project Structure
+---
+
+## 🛠️ **Tech Stack**
+
+| **Technology**            | **Purpose**                        |
+| ------------------------- | ---------------------------------- |
+| ⚛️ **React 18**           | Frontend UI                        |
+| ⚡ **Vite**                | Development & Build Tool           |
+| 🟨 **JavaScript**         | Application Logic                  |
+| 🎨 **CSS3**               | Custom Styling & Responsive Design |
+| 🎵 **React Icons**        | UI Icons                           |
+| 📲 **PWA**                | Installable Web App                |
+| 🎛️ **Media Session API** | Media Controls                     |
+
+---
+
+## 📁 **Project Structure**
+
+```text
 VYBE/
 │
 ├── public/
@@ -218,23 +238,30 @@ VYBE/
 ├── package.json
 ├── vite.config.js
 └── README.md
-⚙️ Customization
+```
+
+---
+
+## ⚙️ **Customization**
 
 The music library can be customized from:
 
-src/data/playlists.js
+**`src/data/playlists.js`**
 
 You can modify:
 
-🎵 Playlist names
-🎧 Song titles
-👤 Artists
-⏱️ Durations
-🖼️ Album artwork
-🔊 Audio files
-🔗 Portfolio URL
-💻 GitHub URL
-🎵 Example Song Object
+* 🎵 **Playlist names**
+* 🎧 **Song titles**
+* 👤 **Artists**
+* ⏱️ **Durations**
+* 🖼️ **Album artwork**
+* 🔊 **Audio files**
+* 🔗 **Portfolio URL**
+* 💻 **GitHub URL**
+
+### 🎵 **Example Song Object**
+
+```javascript
 {
   id: 101,
   title: "Song Name",
@@ -243,41 +270,52 @@ You can modify:
   cover: "/image/cover.webp",
   audio: "/audio/song.mp3"
 }
-🔮 Future Improvements
-🔍 Song search
-❤️ Favorites
-💾 LocalStorage playlist persistence
-🎚️ Audio equalizer
-📥 Download support for user-provided audio
-🌈 More visualizer effects
-🎵 More playlist categories
-⌨️ Keyboard media controls
-🌓 Light / Dark theme support
-👨‍💻 Author
-Shubham Bisht
+```
 
-Web Developer & Designer
+---
+
+## 🔮 **Future Improvements**
+
+* 🔍 **Song search**
+* ❤️ **Favorites**
+* 💾 **LocalStorage playlist persistence**
+* 🎚️ **Audio equalizer**
+* 📥 **Download support for user-provided audio**
+* 🌈 **More visualizer effects**
+* 🎵 **More playlist categories**
+* ⌨️ **Keyboard media controls**
+* 🌓 **Light / Dark theme support**
+
+---
+
+## 👨‍💻 **Author**
+
+### **Shubham Bisht**
+
+**Web Developer & Designer**
 
 <div align="left">
 
+[![GitHub](https://img.shields.io/badge/GitHub-subhambxt03-181717?logo=github\&logoColor=white)](https://github.com/subhambxt03)
 
-
-
-
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-GX%20Shubham-FFAE24)](https://shubhamm-dev.netlify.app/)
 
 </div>
 
-📄 License
+---
 
-This project is licensed under the MIT License.
+## 📄 **License**
 
-You are free to use, modify, and distribute this project according to the terms of the license.
+This project is licensed under the **MIT License**.
+
+You are free to **use, modify, and distribute** this project according to the terms of the license.
+
+---
 
 <div align="center">
 
-⭐ Star this repository if you enjoyed the project!
+### ⭐ **Star this repository if you enjoyed the project!**
 
-Made with ❤️ and 🎵 by Shubham
+**Made with ❤️ and 🎵 by Shubham**
 
 </div>
