@@ -8,7 +8,7 @@
 
 <br />
 
-<img src="./public/image/vybe-splash.png" alt="VYBE Music Player" width="900" />
+<img src="./public/image/vybe.png" alt="VYBE Music Player" width="900" />
 
 <br />
 <br />
