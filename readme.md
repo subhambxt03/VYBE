@@ -22,11 +22,11 @@
 
 <br />
 
-<a href="https://himalayan-echo.netlify.app/">
+<a href="https://vybe-with-shubhamm.netlify.app/">
   <img src="https://img.shields.io/badge/🌐%20Live%20Demo-FFAE24?style=for-the-badge&labelColor=171D2A" />
 </a>
 
-<a href="https://github.com/subhambxt03/Himalayan-Echo">
+<a href="https://github.com/subhambxt03/VYBE.git">
   <img src="https://img.shields.io/badge/💻%20GitHub-FF3F7F?style=for-the-badge&labelColor=171D2A" />
 </a>
 
