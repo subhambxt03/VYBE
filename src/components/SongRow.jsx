@@ -28,7 +28,6 @@ const SongRow = ({ song, index, isActive, onSelect, onRemove }) => {
         {menuOpen && (
           <div className="song-dropdown dropdown-menu">
             <button onClick={(e) => { e.stopPropagation(); onSelect(); setMenuOpen(false); }}>Play</button>
-            <button onClick={(e) => { e.stopPropagation(); onRemove(); setMenuOpen(false); }}>Remove</button>
           </div>
         )}
       </div>

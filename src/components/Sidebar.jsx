@@ -2,7 +2,15 @@ import React from 'react';
 import { FiList } from 'react-icons/fi';
 import '../styles/Sidebar.css';
 
-const Sidebar = ({ playlists, selectedId, onSelect, show, onClose }) => {
+const Sidebar = ({
+  playlists = [],
+  selectedId,
+  onSelect,
+  show,
+  onClose
+}) => {
+ 
+
   return (
     <>
     
@@ -10,41 +18,45 @@ const Sidebar = ({ playlists, selectedId, onSelect, show, onClose }) => {
         <div className="sidebar-section">
           <div className="sidebar-label">LIBRARY</div>
           <div className="sidebar-playlists">
-            {playlists.map(pl => {
-              const songCount = pl.songs.length;
-              return (
-                <div
-                  key={pl.id}
-                  className={`sidebar-playlist ${selectedId === pl.id ? 'active' : ''}`}
-                  onClick={() => onSelect(pl.id)}
-                >
-                  <FiList size={18} />
-                  <span className="playlist-name">{pl.name}</span>
-                  <span className="playlist-count">{songCount}</span>
-                </div>
-              );
-            })}
+            {playlists.length > 0 ? (
+              playlists.map((pl) => {
+                const songCount = pl.songs?.length || 0;
+                return (
+                  <div
+                    key={pl.id}
+                    className={`sidebar-playlist ${
+                      selectedId === pl.id ? 'active' : ''
+                    }`}
+                    onClick={() => onSelect(pl.id)}
+                  >
+                    <FiList size={18} />
+                    <span className="playlist-name">{pl.name}</span>
+                    <span className="playlist-count">{songCount}</span>
+                  </div>
+                );
+              })
+            ) : (
+              <div className="no-playlists">No playlists available</div>
+            )}
           </div>
-        </div>
-      
-        <div className="sidebar-image-wrapper">
-          <img src="/images/photo.webp" alt="sidebar decoration" className="sidebar-image" />
         </div>
       </aside>
 
-      
+    
       {show && (
         <div className="sidebar-overlay" onClick={onClose}>
           <div className="sidebar-modal" onClick={(e) => e.stopPropagation()}>
             <div className="sidebar-section">
               <div className="sidebar-label">LIBRARY</div>
               <div className="sidebar-playlists">
-                {playlists.map(pl => {
-                  const songCount = pl.songs.length;
+                {playlists.map((pl) => {
+                  const songCount = pl.songs?.length || 0;
                   return (
                     <div
                       key={pl.id}
-                      className={`sidebar-playlist ${selectedId === pl.id ? 'active' : ''}`}
+                      className={`sidebar-playlist ${
+                        selectedId === pl.id ? 'active' : ''
+                      }`}
                       onClick={() => {
                         onSelect(pl.id);
                         onClose();
@@ -52,7 +64,7 @@ const Sidebar = ({ playlists, selectedId, onSelect, show, onClose }) => {
                     >
                       <FiList size={18} />
                       <span className="playlist-name">{pl.name}</span>
-                      <span className="playlist-count">{songCount} songs</span>
+                      <span className="playlist-count">{songCount}</span>
                     </div>
                   );
                 })}

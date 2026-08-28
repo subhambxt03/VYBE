@@ -43,7 +43,7 @@ const MusicPlayer = ({
             src={currentSong.cover}
             alt="album"
             className="artwork-image"
-            loading="lazy"   // 👈 LAZY LOAD
+            loading="lazy"   
           />
         </div>
       </div>
@@ -86,7 +86,6 @@ const MusicPlayer = ({
                 <FiRepeat size={20} />
               </button>
 
-              {/* Volume slider – desktop only */}
               <div className="volume-control">
                 <input
                   type="range"

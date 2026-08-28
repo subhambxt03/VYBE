@@ -239,7 +239,6 @@
   width: 100%;
 }
 
-/* ===== MOBILE ===== */
 
 @media (max-width: 768px) {
 
@@ -256,7 +255,7 @@
     margin-left: 0;
   }
 
-  /* BIGGER MOBILE ARTWORK */
+  
   .player-artwork {
     width: min(58vw, 220px);
     height: min(58vw, 220px);

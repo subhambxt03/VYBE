@@ -11,19 +11,42 @@
   z-index: 20;
 }
 
-.more-menu a {
+.more-menu a,
+.more-menu button {
+  width: 100%;
+  box-sizing: border-box;
+
   display: flex;
   align-items: center;
   gap: 12px;
+
   padding: 10px 18px;
+
   color: #F5F5F5;
+  background: transparent;
+  border: none;
+
   text-decoration: none;
   font-size: 0.95rem;
-  transition: background 0.15s;
+  font-family: inherit;
+  text-align: left;
+
+  cursor: pointer;
+
+  transition: background 0.15s ease;
 }
-.more-menu a:hover {
+.more-menu a:hover,
+.more-menu button:hover {
   background: rgba(255, 63, 127, 0.12);
 }
-.more-menu a span {
-  font-size: 1.2rem;
+
+
+.more-menu a svg,
+.more-menu button svg {
+  flex-shrink: 0;
+  font-size: 18px;
+}
+
+.more-menu .install-btn {
+  color: #F5F5F5;
 }
