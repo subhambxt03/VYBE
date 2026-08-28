@@ -137,9 +137,10 @@ A branded startup screen featuring:
 - Yellow → Pink gradient
 - Smooth transition into the application
 
-### 🎨 Brand Gradient
+🎨 Brand & Design
 
-```css
+Brand Gradient
+
 linear-gradient(135deg, #FFAE24, #FF3F7F);
 Color	Hex
 🟡 Gold / Yellow	#FFAE24
@@ -148,7 +149,6 @@ Color	Hex
 ⚪ Primary Text	#F5F5F5
 🔘 Secondary Text	#8D96A8
 🎵 Playlist Collection
-
 #	Playlist	Genre / Mood	Songs
 01	🔥 Trending Pahadi Vibes	Modern Garhwali / Kumaoni	20
 02	🏔️ Old Pahadi Songs	Classic Folk	10
@@ -160,13 +160,16 @@ Color	Hex
 08	🔥 Punjabi Hits	Party & Chartbusters	34
 09	💕 Punjabi Love	Romantic Punjabi	25
 10	💃 Bollywood Dance Hits	High-Energy Dance	18
-<br /> <div align="center">
+
+<br>
+
+<div align="center">
+
 🎧 10 Playlists • 189 Songs • Multiple Genres
+
 </div>
 
-
 🛠️ Tech Stack
-<div align="center">
 Technology	Purpose
 ⚛️ React 18	Frontend UI
 ⚡ Vite	Development & Build Tool
@@ -175,7 +178,6 @@ Technology	Purpose
 🎵 React Icons	UI Icons
 📲 PWA	Installable Web App
 🎛️ Media Session API	Media Controls
-</div>
 📁 Project Structure
 VYBE/
 │
@@ -216,7 +218,6 @@ VYBE/
 ├── package.json
 ├── vite.config.js
 └── README.md
-
 ⚙️ Customization
 
 The music library can be customized from:
@@ -233,9 +234,7 @@ You can modify:
 🔊 Audio files
 🔗 Portfolio URL
 💻 GitHub URL
-
-
-Example Song Object
+🎵 Example Song Object
 {
   id: 101,
   title: "Song Name",
@@ -244,47 +243,41 @@ Example Song Object
   cover: "/image/cover.webp",
   audio: "/audio/song.mp3"
 }
+🔮 Future Improvements
+🔍 Song search
+❤️ Favorites
+💾 LocalStorage playlist persistence
+🎚️ Audio equalizer
+📥 Download support for user-provided audio
+🌈 More visualizer effects
+🎵 More playlist categories
+⌨️ Keyboard media controls
+🌓 Light / Dark theme support
+👨‍💻 Author
+Shubham Bisht
+
+Web Developer & Designer
+
+<div align="left">
 
 
 
-## 🔮 Future Improvements
-
- 🔍 Song search
- ❤️ Favorites
- 💾 LocalStorage playlist persistence
- 🎚️ Audio equalizer
- 📥 Download support for user-provided audio
- 🌈 More visualizer effects
- 🎵 More playlist categories
- ⌨️ Keyboard media controls
- 🌓 Light / Dark theme support
 
 
 
-## 👨‍💻 Author
 
-### Shubham  Bisht
+</div>
 
-**Web Developer & Designer**
+📄 License
 
-[![GitHub](https://img.shields.io/badge/GitHub-subhambxt03-181717?logo=github\&logoColor=white)](https://github.com/subhambxt03)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-GX%20Shubham-FFAE24)](https://shubhamm-dev.netlify.app/)
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License**.
+This project is licensed under the MIT License.
 
 You are free to use, modify, and distribute this project according to the terms of the license.
 
----
-
 <div align="center">
 
-### ⭐ Star this repository if you enjoyed the project!
+⭐ Star this repository if you enjoyed the project!
 
-**Made with ❤️ and 🎵 by  Shubham**
+Made with ❤️ and 🎵 by Shubham
 
 </div>
